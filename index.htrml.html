@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>AI Recipe Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="background-icons">
+🍅 🥕 🍳 🍔 🥦 🍜 🍎 🍌
+</div>
+
+<div class="container">
+
+<!-- INPUT SCREEN -->
+
+<div id="inputScreen">
+
+<h1>🤖 AI Recipe Generator</h1>
+
+<p>Enter ingredients you have:</p>
+
+<input 
+id="ingredients" 
+placeholder="Example: rice, onion, tomato"
+>
+
+<select id="diet">
+
+<option value="any">Any Diet</option>
+<option value="vegan">Vegan</option>
+<option value="vegetarian">Vegetarian</option>
+
+</select>
+
+<button onclick="generateRecipe()">
+🍳 Generate Recipe
+</button>
+
+</div>
+
+
+<!-- RECIPE SCREEN -->
+
+<div id="recipeScreen" style="display:none">
+
+<h2 id="recipeTitle"></h2>
+
+<div class="progress-bar">
+<div class="progress"></div>
+</div>
+
+<div id="recipeSteps"></div>
+
+<button class="backBtn" onclick="goBack()">
+← Back
+</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
